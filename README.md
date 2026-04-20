@@ -7,7 +7,7 @@ bottleneck reports, and AI-generated optimization insights — all in the browse
 Upload a CSV, and within seconds, you see exactly how your process actually runs,
 where it slows down, and what to do about it.
 
-Live Demo → https://processlens.vercel.app
+Live Demo → [https://processlens.vercel.app](https://processlens-three.vercel.app/)
 
 ---
 
@@ -36,7 +36,7 @@ with React Flow. Edge thickness scales with frequency — the busiest paths are
 immediately visible. Bottleneck nodes are highlighted in red.
 
 **Bottleneck Detection**
-Activities where average processing time exceeds 1.5× the overall mean are
+Activities where the average processing time exceeds 1.5× the overall mean are
 automatically flagged as bottlenecks, both in the graph and in the KPI panel.
 
 **Variant Analysis**
@@ -90,11 +90,13 @@ The result is a `ProcessAnalysis` object consumed by all frontend components.
 ## CSV Format
 
 Your event log must be a CSV file with at least these three columns:
+```
 case_id, activity, timestamp
-
+```
 Optional columns: `resource`, `cost`
 
 Example:
+```
 case_id,activity,timestamp,resource,cost
 1001,Order Created,2024-03-01 08:00:00,ERP System,0
 1001,Credit Check,2024-03-01 08:35:00,Finance Bot,5
@@ -102,9 +104,9 @@ case_id,activity,timestamp,resource,cost
 1001,Shipped,2024-03-02 09:00:00,Logistics,50
 1001,Payment Received,2024-03-07 11:00:00,Finance Bot,0
 1002,Order Created,2024-03-01 09:00:00,ERP System,0
+```
 
-Each row is one event. One case has many events. The minimum for meaningful
-analysis is 2 cases.
+Each row is one event. One case has many events. The minimum for meaningful analysis is 2 cases.
 
 ---
 
@@ -130,7 +132,9 @@ cp .env.example .env.local
 ```
 
 Open `.env.local` and set your key:
+```
 ANTHROPIC_API_KEY=sk-ant-your-key-here
+```
 
 **Run**
 
@@ -146,7 +150,7 @@ dashboard in action without preparing any CSV.
 ---
 
 ## Project Structure
-
+```
 processlens/
 ├── src/
 │   ├── app/
@@ -174,7 +178,7 @@ processlens/
 │   └── sample-event-log.csv          # Built-in Order-to-Cash dataset
 └── scripts/
 └── test-mining.ts                # Algorithm validation script
-
+```
 ---
 
 ## Deployment
