@@ -29,7 +29,7 @@ export default function Header() {
       </div>
 
       <a
-        href="https://github.com/YOUR_USERNAME/processlens"
+        href="https://github.com/rirumel/processlens"
         target="_blank"
         rel="noopener noreferrer"
         className="text-sm px-3 py-1.5 rounded-md transition-colors"

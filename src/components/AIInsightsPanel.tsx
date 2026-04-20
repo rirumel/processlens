@@ -135,9 +135,12 @@ export default function AIInsightsPanel({ analysis }: AIInsightsPanelProps) {
             style={{
               background: "rgba(239, 68, 68, 0.08)",
               border: "1px solid rgba(239, 68, 68, 0.2)",
-              color: "var(--pl-bottleneck)",
+              color: "var(--pl-text-muted)",
             }}
           >
+            <p className="font-medium mb-1" style={{ color: "var(--pl-text)" }}>
+              Premium Feature
+            </p>
             {error}
           </div>
         )}
