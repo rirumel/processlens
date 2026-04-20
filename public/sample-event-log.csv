@@ -1,0 +1,337 @@
+case_id,activity,timestamp,resource,cost
+1001,Order Created,2024-03-01 08:00:00,ERP System,0
+1001,Credit Check,2024-03-01 08:35:00,Finance Bot,5
+1001,Inventory Check,2024-03-01 09:10:00,Warehouse System,3
+1001,Order Approved,2024-03-01 10:00:00,Sales Manager,15
+1001,Pick & Pack,2024-03-01 14:30:00,Warehouse Staff,25
+1001,Shipped,2024-03-02 09:00:00,Logistics Partner,50
+1001,Invoice Sent,2024-03-02 09:30:00,ERP System,2
+1001,Payment Received,2024-03-07 11:00:00,Finance Bot,0
+1002,Order Created,2024-03-01 09:15:00,ERP System,0
+1002,Credit Check,2024-03-01 09:45:00,Finance Bot,5
+1002,Inventory Check,2024-03-01 10:20:00,Warehouse System,3
+1002,Order Approved,2024-03-01 11:00:00,Sales Manager,15
+1002,Pick & Pack,2024-03-01 15:00:00,Warehouse Staff,25
+1002,Shipped,2024-03-02 10:30:00,Logistics Partner,50
+1002,Invoice Sent,2024-03-02 11:00:00,ERP System,2
+1002,Payment Received,2024-03-08 09:00:00,Finance Bot,0
+1003,Order Created,2024-03-01 10:00:00,ERP System,0
+1003,Credit Check,2024-03-01 10:30:00,Finance Bot,5
+1003,Inventory Check,2024-03-01 11:15:00,Warehouse System,3
+1003,Order Approved,2024-03-01 12:00:00,Sales Manager,15
+1003,Pick & Pack,2024-03-02 08:00:00,Warehouse Staff,25
+1003,Shipped,2024-03-02 16:00:00,Logistics Partner,50
+1003,Invoice Sent,2024-03-02 16:30:00,ERP System,2
+1003,Payment Received,2024-03-09 10:00:00,Finance Bot,0
+1004,Order Created,2024-03-01 11:00:00,ERP System,0
+1004,Credit Check,2024-03-01 11:40:00,Finance Bot,5
+1004,Inventory Check,2024-03-01 12:10:00,Warehouse System,3
+1004,Order Approved,2024-03-01 13:00:00,Sales Manager,15
+1004,Pick & Pack,2024-03-01 16:30:00,Warehouse Staff,25
+1004,Shipped,2024-03-03 09:00:00,Logistics Partner,50
+1004,Invoice Sent,2024-03-03 09:15:00,ERP System,2
+1004,Payment Received,2024-03-10 14:00:00,Finance Bot,0
+1005,Order Created,2024-03-02 08:00:00,ERP System,0
+1005,Credit Check,2024-03-02 08:30:00,Finance Bot,5
+1005,Inventory Check,2024-03-02 09:00:00,Warehouse System,3
+1005,Order Approved,2024-03-02 09:45:00,Sales Manager,15
+1005,Pick & Pack,2024-03-02 13:00:00,Warehouse Staff,25
+1005,Shipped,2024-03-03 10:00:00,Logistics Partner,50
+1005,Invoice Sent,2024-03-03 10:30:00,ERP System,2
+1005,Payment Received,2024-03-07 15:00:00,Finance Bot,0
+1006,Order Created,2024-03-02 09:00:00,ERP System,0
+1006,Credit Check,2024-03-02 09:30:00,Finance Bot,5
+1006,Inventory Check,2024-03-02 10:10:00,Warehouse System,3
+1006,Order Approved,2024-03-02 11:00:00,Sales Manager,15
+1006,Pick & Pack,2024-03-02 14:30:00,Warehouse Staff,25
+1006,Shipped,2024-03-03 11:00:00,Logistics Partner,50
+1006,Invoice Sent,2024-03-03 11:20:00,ERP System,2
+1006,Payment Received,2024-03-08 10:00:00,Finance Bot,0
+1007,Order Created,2024-03-02 10:30:00,ERP System,0
+1007,Credit Check,2024-03-02 11:00:00,Finance Bot,5
+1007,Inventory Check,2024-03-02 11:45:00,Warehouse System,3
+1007,Order Approved,2024-03-02 12:30:00,Sales Manager,15
+1007,Pick & Pack,2024-03-02 16:00:00,Warehouse Staff,25
+1007,Shipped,2024-03-04 08:30:00,Logistics Partner,50
+1007,Invoice Sent,2024-03-04 09:00:00,ERP System,2
+1007,Payment Received,2024-03-11 09:00:00,Finance Bot,0
+1008,Order Created,2024-03-02 14:00:00,ERP System,0
+1008,Credit Check,2024-03-02 14:30:00,Finance Bot,5
+1008,Inventory Check,2024-03-02 15:00:00,Warehouse System,3
+1008,Order Approved,2024-03-02 15:45:00,Sales Manager,15
+1008,Pick & Pack,2024-03-03 09:00:00,Warehouse Staff,25
+1008,Shipped,2024-03-03 15:00:00,Logistics Partner,50
+1008,Invoice Sent,2024-03-03 15:20:00,ERP System,2
+1008,Payment Received,2024-03-09 11:00:00,Finance Bot,0
+1009,Order Created,2024-03-03 08:00:00,ERP System,0
+1009,Credit Check,2024-03-03 08:25:00,Finance Bot,5
+1009,Inventory Check,2024-03-03 09:00:00,Warehouse System,3
+1009,Order Approved,2024-03-03 09:50:00,Sales Manager,15
+1009,Pick & Pack,2024-03-03 13:30:00,Warehouse Staff,25
+1009,Shipped,2024-03-04 10:00:00,Logistics Partner,50
+1009,Invoice Sent,2024-03-04 10:15:00,ERP System,2
+1009,Payment Received,2024-03-10 09:30:00,Finance Bot,0
+1010,Order Created,2024-03-03 10:00:00,ERP System,0
+1010,Credit Check,2024-03-03 10:30:00,Finance Bot,5
+1010,Inventory Check,2024-03-03 11:00:00,Warehouse System,3
+1010,Order Approved,2024-03-03 12:00:00,Sales Manager,15
+1010,Pick & Pack,2024-03-03 15:00:00,Warehouse Staff,25
+1010,Shipped,2024-03-04 14:00:00,Logistics Partner,50
+1010,Invoice Sent,2024-03-04 14:30:00,ERP System,2
+1010,Payment Received,2024-03-11 10:00:00,Finance Bot,0
+1011,Order Created,2024-03-03 11:00:00,ERP System,0
+1011,Credit Check,2024-03-03 11:30:00,Finance Bot,5
+1011,Credit Rejected,2024-03-03 14:00:00,Finance Team,20
+1011,Manual Review,2024-03-04 10:00:00,Credit Manager,30
+1011,Order Approved,2024-03-05 09:00:00,Finance Director,25
+1011,Inventory Check,2024-03-05 10:00:00,Warehouse System,3
+1011,Pick & Pack,2024-03-05 14:00:00,Warehouse Staff,25
+1011,Shipped,2024-03-06 09:00:00,Logistics Partner,50
+1011,Invoice Sent,2024-03-06 09:30:00,ERP System,2
+1011,Payment Received,2024-03-13 11:00:00,Finance Bot,0
+1012,Order Created,2024-03-04 08:30:00,ERP System,0
+1012,Credit Check,2024-03-04 09:00:00,Finance Bot,5
+1012,Credit Rejected,2024-03-04 11:30:00,Finance Team,20
+1012,Manual Review,2024-03-05 09:00:00,Credit Manager,30
+1012,Order Approved,2024-03-05 15:00:00,Finance Director,25
+1012,Inventory Check,2024-03-05 16:00:00,Warehouse System,3
+1012,Pick & Pack,2024-03-06 10:00:00,Warehouse Staff,25
+1012,Shipped,2024-03-07 08:00:00,Logistics Partner,50
+1012,Invoice Sent,2024-03-07 08:30:00,ERP System,2
+1012,Payment Received,2024-03-14 10:00:00,Finance Bot,0
+1013,Order Created,2024-03-04 10:00:00,ERP System,0
+1013,Credit Check,2024-03-04 10:25:00,Finance Bot,5
+1013,Credit Rejected,2024-03-04 13:00:00,Finance Team,20
+1013,Manual Review,2024-03-05 10:00:00,Credit Manager,30
+1013,Order Approved,2024-03-06 09:00:00,Finance Director,25
+1013,Inventory Check,2024-03-06 09:45:00,Warehouse System,3
+1013,Pick & Pack,2024-03-06 14:00:00,Warehouse Staff,25
+1013,Shipped,2024-03-07 10:00:00,Logistics Partner,50
+1013,Invoice Sent,2024-03-07 10:30:00,ERP System,2
+1013,Payment Received,2024-03-14 14:00:00,Finance Bot,0
+1014,Order Created,2024-03-04 14:00:00,ERP System,0
+1014,Credit Check,2024-03-04 14:30:00,Finance Bot,5
+1014,Credit Rejected,2024-03-04 17:00:00,Finance Team,20
+1014,Manual Review,2024-03-05 14:00:00,Credit Manager,30
+1014,Order Rejected,2024-03-06 10:00:00,Finance Director,10
+1014,Customer Notified,2024-03-06 10:30:00,ERP System,2
+1015,Order Created,2024-03-05 08:00:00,ERP System,0
+1015,Credit Check,2024-03-05 08:30:00,Finance Bot,5
+1015,Credit Rejected,2024-03-05 11:00:00,Finance Team,20
+1015,Manual Review,2024-03-06 09:00:00,Credit Manager,30
+1015,Order Rejected,2024-03-06 16:00:00,Finance Director,10
+1015,Customer Notified,2024-03-06 16:15:00,ERP System,2
+1016,Order Created,2024-03-05 09:00:00,ERP System,0
+1016,Credit Check,2024-03-05 09:20:00,Finance Bot,5
+1016,Inventory Check,2024-03-05 10:00:00,Warehouse System,3
+1016,Order Approved,2024-03-05 10:45:00,Sales Manager,15
+1016,Pick & Pack,2024-03-05 14:00:00,Warehouse Staff,25
+1016,Shipped,2024-03-06 09:00:00,Logistics Partner,50
+1016,Invoice Sent,2024-03-06 09:30:00,ERP System,2
+1016,Payment Received,2024-03-12 10:00:00,Finance Bot,0
+1017,Order Created,2024-03-05 11:00:00,ERP System,0
+1017,Credit Check,2024-03-05 11:30:00,Finance Bot,5
+1017,Inventory Check,2024-03-05 12:00:00,Warehouse System,3
+1017,Out of Stock,2024-03-05 12:15:00,Warehouse System,0
+1017,Backorder Created,2024-03-05 13:00:00,Procurement,10
+1017,Stock Replenished,2024-03-08 09:00:00,Warehouse Staff,35
+1017,Order Approved,2024-03-08 10:00:00,Sales Manager,15
+1017,Pick & Pack,2024-03-08 14:00:00,Warehouse Staff,25
+1017,Shipped,2024-03-09 09:00:00,Logistics Partner,50
+1017,Invoice Sent,2024-03-09 09:30:00,ERP System,2
+1017,Payment Received,2024-03-15 11:00:00,Finance Bot,0
+1018,Order Created,2024-03-05 14:00:00,ERP System,0
+1018,Credit Check,2024-03-05 14:25:00,Finance Bot,5
+1018,Inventory Check,2024-03-05 15:00:00,Warehouse System,3
+1018,Out of Stock,2024-03-05 15:10:00,Warehouse System,0
+1018,Backorder Created,2024-03-05 16:00:00,Procurement,10
+1018,Stock Replenished,2024-03-09 10:00:00,Warehouse Staff,35
+1018,Order Approved,2024-03-09 11:00:00,Sales Manager,15
+1018,Pick & Pack,2024-03-09 15:00:00,Warehouse Staff,25
+1018,Shipped,2024-03-10 08:30:00,Logistics Partner,50
+1018,Invoice Sent,2024-03-10 09:00:00,ERP System,2
+1018,Payment Received,2024-03-17 10:00:00,Finance Bot,0
+1019,Order Created,2024-03-06 08:00:00,ERP System,0
+1019,Credit Check,2024-03-06 08:30:00,Finance Bot,5
+1019,Inventory Check,2024-03-06 09:10:00,Warehouse System,3
+1019,Out of Stock,2024-03-06 09:20:00,Warehouse System,0
+1019,Backorder Created,2024-03-06 10:00:00,Procurement,10
+1019,Stock Replenished,2024-03-10 09:00:00,Warehouse Staff,35
+1019,Order Approved,2024-03-10 10:30:00,Sales Manager,15
+1019,Pick & Pack,2024-03-10 14:00:00,Warehouse Staff,25
+1019,Shipped,2024-03-11 09:00:00,Logistics Partner,50
+1019,Invoice Sent,2024-03-11 09:30:00,ERP System,2
+1019,Payment Received,2024-03-18 11:00:00,Finance Bot,0
+1020,Order Created,2024-03-06 10:00:00,ERP System,0
+1020,Credit Check,2024-03-06 10:30:00,Finance Bot,5
+1020,Inventory Check,2024-03-06 11:15:00,Warehouse System,3
+1020,Order Approved,2024-03-06 12:00:00,Sales Manager,15
+1020,Pick & Pack,2024-03-06 15:30:00,Warehouse Staff,25
+1020,Shipped,2024-03-07 09:00:00,Logistics Partner,50
+1020,Invoice Sent,2024-03-07 09:20:00,ERP System,2
+1020,Payment Received,2024-03-12 14:00:00,Finance Bot,0
+1021,Order Created,2024-03-06 11:30:00,ERP System,0
+1021,Credit Check,2024-03-06 12:00:00,Finance Bot,5
+1021,Inventory Check,2024-03-06 12:40:00,Warehouse System,3
+1021,Order Approved,2024-03-06 13:30:00,Sales Manager,15
+1021,Pick & Pack,2024-03-06 16:00:00,Warehouse Staff,25
+1021,Shipped,2024-03-07 10:00:00,Logistics Partner,50
+1021,Invoice Sent,2024-03-07 10:15:00,ERP System,2
+1021,Payment Received,2024-03-13 09:00:00,Finance Bot,0
+1022,Order Created,2024-03-07 08:00:00,ERP System,0
+1022,Credit Check,2024-03-07 08:30:00,Finance Bot,5
+1022,Credit Rejected,2024-03-07 11:00:00,Finance Team,20
+1022,Manual Review,2024-03-08 09:00:00,Credit Manager,30
+1022,Order Approved,2024-03-08 14:00:00,Finance Director,25
+1022,Inventory Check,2024-03-08 15:00:00,Warehouse System,3
+1022,Pick & Pack,2024-03-09 09:00:00,Warehouse Staff,25
+1022,Shipped,2024-03-10 08:00:00,Logistics Partner,50
+1022,Invoice Sent,2024-03-10 08:30:00,ERP System,2
+1022,Payment Received,2024-03-17 10:00:00,Finance Bot,0
+1023,Order Created,2024-03-07 10:00:00,ERP System,0
+1023,Credit Check,2024-03-07 10:30:00,Finance Bot,5
+1023,Inventory Check,2024-03-07 11:00:00,Warehouse System,3
+1023,Order Approved,2024-03-07 11:45:00,Sales Manager,15
+1023,Pick & Pack,2024-03-07 14:30:00,Warehouse Staff,25
+1023,Shipped,2024-03-08 09:00:00,Logistics Partner,50
+1023,Invoice Sent,2024-03-08 09:15:00,ERP System,2
+1023,Payment Received,2024-03-14 11:00:00,Finance Bot,0
+1024,Order Created,2024-03-07 13:00:00,ERP System,0
+1024,Credit Check,2024-03-07 13:30:00,Finance Bot,5
+1024,Inventory Check,2024-03-07 14:00:00,Warehouse System,3
+1024,Order Approved,2024-03-07 15:00:00,Sales Manager,15
+1024,Pick & Pack,2024-03-08 08:00:00,Warehouse Staff,25
+1024,Shipped,2024-03-08 15:00:00,Logistics Partner,50
+1024,Invoice Sent,2024-03-08 15:30:00,ERP System,2
+1024,Payment Received,2024-03-15 09:00:00,Finance Bot,0
+1025,Order Created,2024-03-08 08:00:00,ERP System,0
+1025,Credit Check,2024-03-08 08:20:00,Finance Bot,5
+1025,Inventory Check,2024-03-08 09:00:00,Warehouse System,3
+1025,Order Approved,2024-03-08 09:30:00,Sales Manager,15
+1025,Pick & Pack,2024-03-08 12:00:00,Warehouse Staff,25
+1025,Shipped,2024-03-09 08:00:00,Logistics Partner,50
+1025,Invoice Sent,2024-03-09 08:15:00,ERP System,2
+1025,Payment Received,2024-03-14 10:00:00,Finance Bot,0
+1026,Order Created,2024-03-08 09:30:00,ERP System,0
+1026,Credit Check,2024-03-08 10:00:00,Finance Bot,5
+1026,Inventory Check,2024-03-08 10:45:00,Warehouse System,3
+1026,Order Approved,2024-03-08 11:30:00,Sales Manager,15
+1026,Pick & Pack,2024-03-08 15:00:00,Warehouse Staff,25
+1026,Shipped,2024-03-09 10:00:00,Logistics Partner,50
+1026,Invoice Sent,2024-03-09 10:30:00,ERP System,2
+1026,Payment Received,2024-03-15 14:00:00,Finance Bot,0
+1027,Order Created,2024-03-08 11:00:00,ERP System,0
+1027,Credit Check,2024-03-08 11:30:00,Finance Bot,5
+1027,Credit Rejected,2024-03-08 14:00:00,Finance Team,20
+1027,Manual Review,2024-03-09 09:00:00,Credit Manager,30
+1027,Order Rejected,2024-03-09 15:00:00,Finance Director,10
+1027,Customer Notified,2024-03-09 15:30:00,ERP System,2
+1028,Order Created,2024-03-08 14:00:00,ERP System,0
+1028,Credit Check,2024-03-08 14:30:00,Finance Bot,5
+1028,Inventory Check,2024-03-08 15:00:00,Warehouse System,3
+1028,Order Approved,2024-03-08 16:00:00,Sales Manager,15
+1028,Pick & Pack,2024-03-09 08:30:00,Warehouse Staff,25
+1028,Shipped,2024-03-09 14:00:00,Logistics Partner,50
+1028,Invoice Sent,2024-03-09 14:15:00,ERP System,2
+1028,Payment Received,2024-03-16 10:00:00,Finance Bot,0
+1029,Order Created,2024-03-09 08:00:00,ERP System,0
+1029,Credit Check,2024-03-09 08:30:00,Finance Bot,5
+1029,Inventory Check,2024-03-09 09:15:00,Warehouse System,3
+1029,Order Approved,2024-03-09 10:00:00,Sales Manager,15
+1029,Pick & Pack,2024-03-09 13:00:00,Warehouse Staff,25
+1029,Shipped,2024-03-10 09:00:00,Logistics Partner,50
+1029,Invoice Sent,2024-03-10 09:30:00,ERP System,2
+1029,Payment Received,2024-03-16 11:00:00,Finance Bot,0
+1030,Order Created,2024-03-09 10:00:00,ERP System,0
+1030,Credit Check,2024-03-09 10:30:00,Finance Bot,5
+1030,Credit Rejected,2024-03-09 13:00:00,Finance Team,20
+1030,Manual Review,2024-03-10 09:00:00,Credit Manager,30
+1030,Order Approved,2024-03-11 09:00:00,Finance Director,25
+1030,Inventory Check,2024-03-11 10:00:00,Warehouse System,3
+1030,Pick & Pack,2024-03-11 14:00:00,Warehouse Staff,25
+1030,Shipped,2024-03-12 08:00:00,Logistics Partner,50
+1030,Invoice Sent,2024-03-12 08:30:00,ERP System,2
+1030,Payment Received,2024-03-19 10:00:00,Finance Bot,0
+1031,Order Created,2024-03-10 08:00:00,ERP System,0
+1031,Credit Check,2024-03-10 08:30:00,Finance Bot,5
+1031,Inventory Check,2024-03-10 09:00:00,Warehouse System,3
+1031,Order Approved,2024-03-10 09:45:00,Sales Manager,15
+1031,Pick & Pack,2024-03-10 13:00:00,Warehouse Staff,25
+1031,Shipped,2024-03-11 09:00:00,Logistics Partner,50
+1031,Invoice Sent,2024-03-11 09:20:00,ERP System,2
+1031,Payment Received,2024-03-17 10:00:00,Finance Bot,0
+1032,Order Created,2024-03-10 10:30:00,ERP System,0
+1032,Credit Check,2024-03-10 11:00:00,Finance Bot,5
+1032,Inventory Check,2024-03-10 11:30:00,Warehouse System,3
+1032,Order Approved,2024-03-10 12:15:00,Sales Manager,15
+1032,Pick & Pack,2024-03-10 15:30:00,Warehouse Staff,25
+1032,Shipped,2024-03-11 10:00:00,Logistics Partner,50
+1032,Invoice Sent,2024-03-11 10:15:00,ERP System,2
+1032,Payment Received,2024-03-18 09:00:00,Finance Bot,0
+1033,Order Created,2024-03-10 14:00:00,ERP System,0
+1033,Credit Check,2024-03-10 14:30:00,Finance Bot,5
+1033,Inventory Check,2024-03-10 15:00:00,Warehouse System,3
+1033,Out of Stock,2024-03-10 15:10:00,Warehouse System,0
+1033,Backorder Created,2024-03-10 16:00:00,Procurement,10
+1033,Stock Replenished,2024-03-14 09:00:00,Warehouse Staff,35
+1033,Order Approved,2024-03-14 10:00:00,Sales Manager,15
+1033,Pick & Pack,2024-03-14 14:00:00,Warehouse Staff,25
+1033,Shipped,2024-03-15 09:00:00,Logistics Partner,50
+1033,Invoice Sent,2024-03-15 09:30:00,ERP System,2
+1033,Payment Received,2024-03-22 10:00:00,Finance Bot,0
+1034,Order Created,2024-03-11 08:00:00,ERP System,0
+1034,Credit Check,2024-03-11 08:30:00,Finance Bot,5
+1034,Inventory Check,2024-03-11 09:15:00,Warehouse System,3
+1034,Order Approved,2024-03-11 10:00:00,Sales Manager,15
+1034,Pick & Pack,2024-03-11 13:30:00,Warehouse Staff,25
+1034,Shipped,2024-03-12 09:00:00,Logistics Partner,50
+1034,Invoice Sent,2024-03-12 09:15:00,ERP System,2
+1034,Payment Received,2024-03-19 11:00:00,Finance Bot,0
+1035,Order Created,2024-03-11 10:00:00,ERP System,0
+1035,Credit Check,2024-03-11 10:30:00,Finance Bot,5
+1035,Credit Rejected,2024-03-11 13:00:00,Finance Team,20
+1035,Manual Review,2024-03-12 09:00:00,Credit Manager,30
+1035,Order Approved,2024-03-12 14:00:00,Finance Director,25
+1035,Inventory Check,2024-03-12 15:00:00,Warehouse System,3
+1035,Pick & Pack,2024-03-13 08:00:00,Warehouse Staff,25
+1035,Shipped,2024-03-13 15:00:00,Logistics Partner,50
+1035,Invoice Sent,2024-03-13 15:30:00,ERP System,2
+1035,Payment Received,2024-03-20 10:00:00,Finance Bot,0
+1036,Order Created,2024-03-11 13:00:00,ERP System,0
+1036,Credit Check,2024-03-11 13:30:00,Finance Bot,5
+1036,Inventory Check,2024-03-11 14:00:00,Warehouse System,3
+1036,Order Approved,2024-03-11 15:00:00,Sales Manager,15
+1036,Pick & Pack,2024-03-12 08:00:00,Warehouse Staff,25
+1036,Shipped,2024-03-12 14:00:00,Logistics Partner,50
+1036,Invoice Sent,2024-03-12 14:20:00,ERP System,2
+1036,Payment Received,2024-03-18 11:00:00,Finance Bot,0
+1037,Order Created,2024-03-12 08:00:00,ERP System,0
+1037,Credit Check,2024-03-12 08:25:00,Finance Bot,5
+1037,Inventory Check,2024-03-12 09:00:00,Warehouse System,3
+1037,Order Approved,2024-03-12 09:45:00,Sales Manager,15
+1037,Pick & Pack,2024-03-12 13:00:00,Warehouse Staff,25
+1037,Shipped,2024-03-13 08:30:00,Logistics Partner,50
+1037,Invoice Sent,2024-03-13 09:00:00,ERP System,2
+1037,Payment Received,2024-03-19 10:00:00,Finance Bot,0
+1038,Order Created,2024-03-12 10:00:00,ERP System,0
+1038,Credit Check,2024-03-12 10:30:00,Finance Bot,5
+1038,Inventory Check,2024-03-12 11:00:00,Warehouse System,3
+1038,Order Approved,2024-03-12 12:00:00,Sales Manager,15
+1038,Pick & Pack,2024-03-12 15:30:00,Warehouse Staff,25
+1038,Shipped,2024-03-13 10:00:00,Logistics Partner,50
+1038,Invoice Sent,2024-03-13 10:15:00,ERP System,2
+1038,Payment Received,2024-03-20 09:00:00,Finance Bot,0
+1039,Order Created,2024-03-12 14:00:00,ERP System,0
+1039,Credit Check,2024-03-12 14:30:00,Finance Bot,5
+1039,Credit Rejected,2024-03-12 17:00:00,Finance Team,20
+1039,Manual Review,2024-03-13 10:00:00,Credit Manager,30
+1039,Order Rejected,2024-03-13 16:00:00,Finance Director,10
+1039,Customer Notified,2024-03-13 16:15:00,ERP System,2
+1040,Order Created,2024-03-13 08:00:00,ERP System,0
+1040,Credit Check,2024-03-13 08:30:00,Finance Bot,5
+1040,Inventory Check,2024-03-13 09:00:00,Warehouse System,3
+1040,Order Approved,2024-03-13 10:00:00,Sales Manager,15
+1040,Pick & Pack,2024-03-13 13:00:00,Warehouse Staff,25
+1040,Shipped,2024-03-14 08:00:00,Logistics Partner,50
+1040,Invoice Sent,2024-03-14 08:15:00,ERP System,2
+1040,Payment Received,2024-03-20 10:00:00,Finance Bot,0

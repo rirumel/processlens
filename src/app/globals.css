@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+:root {
+  --pl-bg: #f5f6fa;
+  --pl-bg-card: #ffffff;
+  --pl-bg-card-hover: #f0f4ff;
+  --pl-bg-input: #f8f9fc;
+  --pl-border: #e2e6f0;
+  --pl-border-focus: #2563eb;
+
+  --pl-text: #1a1f36;
+  --pl-text-muted: #4a5278;
+  --pl-text-dim: #9099b8;
+
+  --pl-accent: #2563eb;
+  --pl-accent-hover: #1d4ed8;
+  --pl-accent-glow: rgba(37, 99, 235, 0.08);
+
+  --pl-success: #16a34a;
+  --pl-warning: #d97706;
+  --pl-danger: #dc2626;
+
+  --pl-bottleneck: #dc2626;
+  --pl-happy-path: #16a34a;
+  --pl-variant: #7c3aed;
+
+  --background: var(--pl-bg);
+  --foreground: var(--pl-text);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--pl-bg);
+  color: var(--pl-text);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+.react-flow__node {
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+.react-flow__background {
+  background: var(--pl-bg) !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--pl-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--pl-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--pl-text-dim);
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 var(--pl-accent-glow);
+  }
+  50% {
+    box-shadow: 0 0 20px 4px var(--pl-accent-glow);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.4s ease-out forwards;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
