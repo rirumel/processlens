@@ -3,6 +3,7 @@
 import { Clock, GitBranch, AlertTriangle, BarChart3 } from "lucide-react";
 import { ProcessAnalysis } from "@/types";
 import { formatDuration } from "@/lib/processmining";
+import { useLanguage } from "@/context/LanguageContext";
 
 interface KPIDashboardProps {
   analysis: ProcessAnalysis;
@@ -51,37 +52,38 @@ function KPICard({ icon, label, value, subtitle, accentColor = "var(--pl-accent)
 export default function KPIDashboard({ analysis }: KPIDashboardProps) {
   const topBottleneck = analysis.bottlenecks[0] || "None";
   const bottleneckNode = analysis.nodes.find((n) => n.activity === topBottleneck);
+  const { t } = useLanguage();
 
   return (
     <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
       <KPICard
         icon={<BarChart3 size={16} />}
-        label="Total Cases"
+        label={t("kpiTotalCases")}
         value={analysis.totalCases.toLocaleString()}
-        subtitle={`${analysis.nodes.length} unique activities`}
+        subtitle={`${analysis.nodes.length} ${t("kpiUniqueActivities")}`}
       />
       <KPICard
         icon={<Clock size={16} />}
-        label="Avg Cycle Time"
+        label={t("kpiAvgCycleTime")}
         value={formatDuration(analysis.avgCycleTime * 60)}
         subtitle={`Median: ${formatDuration(analysis.medianCycleTime * 60)}`}
         accentColor="var(--pl-warning)"
       />
       <KPICard
         icon={<GitBranch size={16} />}
-        label="Process Variants"
+        label={t("kpiVariants")}
         value={analysis.variants.length.toString()}
-        subtitle={`Happy path: ${analysis.variants[0]?.percentage.toFixed(0) || 0}% of cases`}
+        subtitle={`${t("kpiHappyPath")}: ${analysis.variants[0]?.percentage.toFixed(0) || 0}% of ${t("kpiOfCases")}`}
         accentColor="var(--pl-variant)"
       />
       <KPICard
         icon={<AlertTriangle size={16} />}
-        label="Top Bottleneck"
+        label={t("kpiBottleneck")}
         value={topBottleneck}
         subtitle={
           bottleneckNode
-            ? `Avg wait: ${formatDuration(bottleneckNode.avgDuration)}`
-            : "No bottlenecks detected"
+            ? `${t("kpiAvgWait")}: ${formatDuration(bottleneckNode.avgDuration)}`
+            : t("kpiNoBottleneck")
         }
         accentColor="var(--pl-bottleneck)"
       />

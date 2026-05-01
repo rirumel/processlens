@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Sparkles, Loader2, AlertTriangle, Zap, Shield, DollarSign } from "lucide-react";
 import { ProcessAnalysis, AIInsight } from "@/types";
+import { useLanguage } from "@/context/LanguageContext";
 
 interface AIInsightsPanelProps {
   analysis: ProcessAnalysis;
@@ -28,10 +29,18 @@ const impactColors: Record<AIInsight["impact"], string> = {
   low: "var(--pl-success)",
 };
 
+
 export default function AIInsightsPanel({ analysis }: AIInsightsPanelProps) {
   const [insights, setInsights] = useState<AIInsight[]>([]);
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const { t, language } = useLanguage();
+
+  const impactLabels = {
+    high: t("highImpact"),
+    medium: t("mediumImpact"),
+    low: t("lowImpact"),
+  };
 
   const fetchInsights = async () => {
     setIsLoading(true);
@@ -41,7 +50,7 @@ export default function AIInsightsPanel({ analysis }: AIInsightsPanelProps) {
       const response = await fetch("/api/insights", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ analysis }),
+        body: JSON.stringify({ analysis, language }),
       });
 
       const data = await response.json();
@@ -73,17 +82,8 @@ export default function AIInsightsPanel({ analysis }: AIInsightsPanelProps) {
         <div className="flex items-center gap-2">
           <Sparkles size={16} style={{ color: "var(--pl-accent)" }} />
           <h3 className="text-sm font-semibold" style={{ color: "var(--pl-text)" }}>
-            AI-Powered Insights
+            {t("aiTitle")}
           </h3>
-          <span
-            className="text-xs px-2 py-0.5 rounded-full"
-            style={{
-              background: "var(--pl-accent-glow)",
-              color: "var(--pl-accent)",
-            }}
-          >
-            Claude
-          </span>
         </div>
 
         <button
@@ -99,12 +99,12 @@ export default function AIInsightsPanel({ analysis }: AIInsightsPanelProps) {
           {isLoading ? (
             <>
               <Loader2 size={14} className="animate-spin" />
-              Analyzing…
+              {t("aiAnalyzing")}
             </>
           ) : (
             <>
               <Sparkles size={14} />
-              {insights.length > 0 ? "Regenerate" : "Generate Insights"}
+              {insights.length > 0 ? t("aiRegenerate") : t("aiGenerate")}
             </>
           )}
         </button>
@@ -120,10 +120,10 @@ export default function AIInsightsPanel({ analysis }: AIInsightsPanelProps) {
               style={{ color: "var(--pl-text-dim)" }}
             />
             <p className="text-sm mb-1" style={{ color: "var(--pl-text-muted)" }}>
-              Get AI-powered optimization suggestions
+              {t("aiEmptyTitle")}
             </p>
             <p className="text-xs" style={{ color: "var(--pl-text-dim)" }}>
-              Claude will analyze your process data and identify improvement opportunities
+              {t("aiEmptySubtitle")}
             </p>
           </div>
         )}
@@ -139,7 +139,7 @@ export default function AIInsightsPanel({ analysis }: AIInsightsPanelProps) {
             }}
           >
             <p className="font-medium mb-1" style={{ color: "var(--pl-text)" }}>
-              Premium Feature
+              {t("aiPremiumTitle")}
             </p>
             {error}
           </div>
@@ -203,7 +203,7 @@ export default function AIInsightsPanel({ analysis }: AIInsightsPanelProps) {
                       color: impactColors[insight.impact],
                     }}
                   >
-                    {insight.impact} impact
+                    {impactLabels[insight.impact]}
                   </span>
                 </div>
                 <p

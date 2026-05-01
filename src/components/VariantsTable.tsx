@@ -2,12 +2,15 @@
 
 import { ProcessVariant } from "@/types";
 import { formatDuration } from "@/lib/processmining";
+import { useLanguage } from "@/context/LanguageContext";
 
 interface VariantsTableProps {
   variants: ProcessVariant[];
 }
 
 export default function VariantsTable({ variants }: VariantsTableProps) {
+  const { t } = useLanguage();
+
   return (
     <div
       className="rounded-xl overflow-hidden animate-fade-in-up"
@@ -21,7 +24,7 @@ export default function VariantsTable({ variants }: VariantsTableProps) {
         style={{ borderBottom: "1px solid var(--pl-border)" }}
       >
         <h3 className="text-sm font-semibold" style={{ color: "var(--pl-text)" }}>
-          Process Variants
+          {t("variantsTitle")}
         </h3>
       </div>
 
@@ -39,25 +42,25 @@ export default function VariantsTable({ variants }: VariantsTableProps) {
                 className="text-left px-4 py-2.5 font-medium text-xs"
                 style={{ color: "var(--pl-text-dim)" }}
               >
-                Process Path
+                {t("variantPath")}
               </th>
               <th
                 className="text-right px-4 py-2.5 font-medium text-xs"
                 style={{ color: "var(--pl-text-dim)" }}
               >
-                Cases
+                {t("variantCases")}
               </th>
               <th
                 className="text-right px-4 py-2.5 font-medium text-xs"
                 style={{ color: "var(--pl-text-dim)" }}
               >
-                Share
+                {t("variantShare")}
               </th>
               <th
                 className="text-right px-4 py-2.5 font-medium text-xs"
                 style={{ color: "var(--pl-text-dim)" }}
               >
-                Avg Cycle Time
+                {t("variantCycleTime")}
               </th>
             </tr>
           </thead>
@@ -92,7 +95,7 @@ export default function VariantsTable({ variants }: VariantsTableProps) {
                           color: "var(--pl-happy-path)",
                         }}
                       >
-                        Happy Path
+                        {t("variantHappyPath")}
                       </span>
                     )}
                     {variant.activities.map((act, i) => (

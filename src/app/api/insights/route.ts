@@ -4,18 +4,7 @@ import { ProcessAnalysis, InsightsResponse } from "@/types";
 
 export async function POST(request: NextRequest): Promise<NextResponse<InsightsResponse>> {
   try {
-    const body = await request.json();
-    const analysis: ProcessAnalysis = body.analysis;
-
-    if (!process.env.ANTHROPIC_API_KEY) {
-      return NextResponse.json(
-        {
-          success: false,
-          error: "AI Insights are available in the premium version of ProcessLens. This live demo runs without a configured AI backend.",
-        },
-        { status: 200 }
-      );
-    }
+    const { analysis, language } = await request.json();
 
     if (!analysis || !analysis.nodes || !analysis.edges) {
       return NextResponse.json(
@@ -24,7 +13,7 @@ export async function POST(request: NextRequest): Promise<NextResponse<InsightsR
       );
     }
 
-    const insights = await getProcessInsights(analysis);
+    const insights = await getProcessInsights(analysis, language);
 
     return NextResponse.json({ success: true, data: insights });
   } catch (error) {

@@ -1,7 +1,8 @@
 import { ProcessAnalysis, AIInsight } from "@/types";
 
 export async function getProcessInsights(
-  analysis: ProcessAnalysis
+  analysis: ProcessAnalysis,
+  language: string = "en"
 ): Promise<AIInsight[]> {
   const apiKey = process.env.ANTHROPIC_API_KEY;
 
@@ -9,7 +10,11 @@ export async function getProcessInsights(
     throw new Error("ANTHROPIC_API_KEY is not configured");
   }
 
-  const prompt = `You are a senior business process optimization consultant specializing in process mining (like SAP Signavio or Celonis).
+  const languageInstruction = language === "de"
+  ? "Respond entirely in German. All titles and descriptions must be in German."
+  : "Respond entirely in English.";
+
+  const prompt = `${languageInstruction} You are a senior business process optimization consultant specializing in process mining (like SAP Signavio or Celonis).
 
 Analyze this process mining data and provide 4-5 actionable, specific insights:
 

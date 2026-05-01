@@ -9,11 +9,13 @@ import VariantsTable from "@/components/VariantsTable";
 import AIInsightsPanel from "@/components/AIInsightsPanel";
 import { EventLog, ProcessAnalysis } from "@/types";
 import { RotateCcw } from "lucide-react";
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function Home() {
   const [analysis, setAnalysis] = useState<ProcessAnalysis | null>(null);
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const { t } = useLanguage();
 
   const analyzeEvents = useCallback(async (events: EventLog[]) => {
     const res = await fetch("/api/analyze", {
@@ -116,10 +118,10 @@ export default function Home() {
             <div className="flex items-center justify-between">
               <div>
                 <h2 className="text-xl font-semibold" style={{ color: "var(--pl-text)" }}>
-                  Process Analysis
+                  {t("analysisTitle")}
                 </h2>
                 <p className="text-sm mt-0.5" style={{ color: "var(--pl-text-muted)" }}>
-                  {analysis.totalCases} cases · {analysis.nodes.length} activities · {analysis.variants.length} variants
+                  {analysis.totalCases} {t("metaCases")} · {analysis.nodes.length} {t("metaActivities")} · {analysis.variants.length} {t("metaVariants")}
                 </p>
               </div>
               <button
@@ -131,7 +133,7 @@ export default function Home() {
                 }}
               >
                 <RotateCcw size={14} />
-                New Analysis
+                {t("newAnalysis")}
               </button>
             </div>
 
@@ -158,7 +160,7 @@ export default function Home() {
           color: "var(--pl-text-dim)",
         }}
       >
-        ©2026 ProcessLens. All rights reserved
+        {t("footerText")}
       </footer>
     </div>
   );

@@ -16,6 +16,7 @@ import "reactflow/dist/style.css";
 import dagre from "dagre";
 import { ProcessAnalysis } from "@/types";
 import { formatDuration } from "@/lib/processmining";
+import { useLanguage } from "@/context/LanguageContext";
 
 interface ProcessFlowGraphProps {
   analysis: ProcessAnalysis;
@@ -30,6 +31,8 @@ function ProcessNodeComponent({ data }: NodeProps) {
       : data.isEnd
         ? "var(--pl-text-dim)"
         : "var(--pl-accent)";
+
+  const { t } = useLanguage();
 
   return (
     <div
@@ -66,7 +69,7 @@ function ProcessNodeComponent({ data }: NodeProps) {
             color: "var(--pl-bottleneck)",
           }}
         >
-          ⚠ Bottleneck
+          ⚠ {t("graphBottleneck")}
         </div>
       )}
       <Handle type="source" position={Position.Bottom} style={{ background: bgColor, border: "none", width: 8, height: 8 }} />
@@ -162,6 +165,8 @@ export default function ProcessFlowGraph({ analysis }: ProcessFlowGraphProps) {
     setTimeout(() => instance.fitView(), 100);
   }, []);
 
+  const { t } = useLanguage();
+
   return (
     <div
       className="rounded-xl overflow-hidden animate-fade-in-up"
@@ -176,20 +181,20 @@ export default function ProcessFlowGraph({ analysis }: ProcessFlowGraphProps) {
         style={{ borderBottom: "1px solid var(--pl-border)" }}
       >
         <h3 className="text-sm font-semibold" style={{ color: "var(--pl-text)" }}>
-          Process Flow — Directly-Follows Graph
+          {t("graphTitle")}
         </h3>
         <div className="flex items-center gap-4 text-xs" style={{ color: "var(--pl-text-dim)" }}>
           <span className="flex items-center gap-1.5">
             <span className="w-2.5 h-2.5 rounded-full" style={{ background: "var(--pl-success)" }} />
-            Start
+            {t("graphStart")}
           </span>
           <span className="flex items-center gap-1.5">
             <span className="w-2.5 h-2.5 rounded-full" style={{ background: "var(--pl-bottleneck)" }} />
-            Bottleneck
+            {t("graphBottleneck")}
           </span>
           <span className="flex items-center gap-1.5">
             <span className="w-2.5 h-2.5 rounded-full" style={{ background: "var(--pl-text-dim)" }} />
-            End
+            {t("graphEnd")}
           </span>
         </div>
       </div>

@@ -2,6 +2,7 @@
 
 import { useCallback, useState } from "react";
 import { Upload, FileText, Database, Loader2 } from "lucide-react";
+import { useLanguage } from "@/context/LanguageContext";
 
 interface FileUploadProps {
   onUpload: (file: File) => void;
@@ -11,6 +12,7 @@ interface FileUploadProps {
 
 export default function FileUpload({ onUpload, onLoadSample, isLoading }: FileUploadProps) {
   const [isDragging, setIsDragging] = useState(false);
+  const { t } = useLanguage();
 
   const handleDragOver = useCallback((e: React.DragEvent) => {
     e.preventDefault();
@@ -51,7 +53,7 @@ export default function FileUpload({ onUpload, onLoadSample, isLoading }: FileUp
         style={{ background: "var(--pl-bg-card)", border: "1px solid var(--pl-border)" }}
       >
         <Loader2 size={32} className="animate-spin" style={{ color: "var(--pl-accent)" }} />
-        <p style={{ color: "var(--pl-text-muted)" }}>Analyzing process data…</p>
+        <p style={{ color: "var(--pl-text-muted)" }}>{t("aiAnalyzing")}</p>
       </div>
     );
   }
@@ -60,13 +62,15 @@ export default function FileUpload({ onUpload, onLoadSample, isLoading }: FileUp
     <div className="flex flex-col items-center gap-6 py-12">
       <div className="text-center mb-2">
         <h2 className="text-2xl font-semibold mb-2" style={{ color: "var(--pl-text)" }}>
-          Discover Your Process
+          {t("uploadTitle")}
         </h2>
         <p className="text-sm max-w-md" style={{ color: "var(--pl-text-muted)" }}>
-          Upload a CSV event log with <code className="text-xs px-1.5 py-0.5 rounded" style={{ background: "var(--pl-bg-input)", color: "var(--pl-accent)" }}>case_id</code>,{" "}
-          <code className="text-xs px-1.5 py-0.5 rounded" style={{ background: "var(--pl-bg-input)", color: "var(--pl-accent)" }}>activity</code>, and{" "}
-          <code className="text-xs px-1.5 py-0.5 rounded" style={{ background: "var(--pl-bg-input)", color: "var(--pl-accent)" }}>timestamp</code> columns
-          to mine your business process.
+            {t("uploadSubtitleStart")}{" "}
+          <code className="text-xs px-1.5 py-0.5 rounded" style={{ background: "var(--pl-bg-input)", color: "var(--pl-accent)" }}>case_id</code>,{" "}
+          <code className="text-xs px-1.5 py-0.5 rounded" style={{ background: "var(--pl-bg-input)", color: "var(--pl-accent)" }}>activity</code>,{" "}
+            {t("uploadSubtitleMiddle")}{" "}
+          <code className="text-xs px-1.5 py-0.5 rounded" style={{ background: "var(--pl-bg-input)", color: "var(--pl-accent)" }}>timestamp</code>{" "}
+            {t("uploadSubtitleEnd")}
         </p>
       </div>
 
@@ -90,10 +94,10 @@ export default function FileUpload({ onUpload, onLoadSample, isLoading }: FileUp
         </div>
         <div className="text-center">
           <p className="font-medium mb-1" style={{ color: "var(--pl-text)" }}>
-            Drop your CSV here or click to browse
+            {t("uploadDropzone")}
           </p>
           <p className="text-xs" style={{ color: "var(--pl-text-dim)" }}>
-            Supports event logs up to 5MB
+            {t("uploadSizeLimit")}
           </p>
         </div>
         <input
@@ -108,7 +112,7 @@ export default function FileUpload({ onUpload, onLoadSample, isLoading }: FileUp
       {/* Divider */}
       <div className="flex items-center gap-4 w-full max-w-lg">
         <div className="flex-1 h-px" style={{ background: "var(--pl-border)" }} />
-        <span className="text-xs" style={{ color: "var(--pl-text-dim)" }}>or</span>
+        <span className="text-xs" style={{ color: "var(--pl-text-dim)" }}>{t("uploadOr")}</span>
         <div className="flex-1 h-px" style={{ background: "var(--pl-border)" }} />
       </div>
 
@@ -131,7 +135,7 @@ export default function FileUpload({ onUpload, onLoadSample, isLoading }: FileUp
         }}
       >
         <Database size={16} />
-        Try with sample Order-to-Cash data
+        {t("uploadSample")}
       </button>
 
       {/* CSV format hint */}
@@ -141,7 +145,7 @@ export default function FileUpload({ onUpload, onLoadSample, isLoading }: FileUp
       >
         <div className="flex items-center gap-2 mb-2" style={{ color: "var(--pl-text-muted)" }}>
           <FileText size={14} />
-          <span className="font-medium">Expected CSV format</span>
+          <span className="font-medium">{t("uploadFormat")}</span>
         </div>
         <pre style={{ color: "var(--pl-text-dim)" }}>
 {`case_id,activity,timestamp,resource,cost

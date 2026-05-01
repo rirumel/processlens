@@ -1,8 +1,23 @@
 "use client";
 
-import { Activity } from "lucide-react";
+import { Activity, Sun, Moon  } from "lucide-react";
+import { useTheme } from "@/context/ThemeContext";
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function Header() {
+  const { theme, toggleTheme } = useTheme();
+  const { language, setLanguage } = useLanguage();
+  const { t } = useLanguage();
+
+  const toggleLanguage = () => {
+    setLanguage(language === "en" ? "de" : "en");
+  };
+
+  const buttonStyle = {
+    color: "var(--pl-text-muted)",
+    border: "1px solid var(--pl-border)",
+  };
+
   return (
     <header
       className="border-b px-6 py-4 flex items-center justify-between"
@@ -19,27 +34,39 @@ export default function Header() {
           <Activity size={20} className="text-white" />
         </div>
         <div>
-          <h1 className="text-lg font-semibold tracking-tight" style={{ color: "var(--pl-text)" }}>
+          <h1
+            className="text-lg font-semibold tracking-tight"
+            style={{ color: "var(--pl-text)" }}
+          >
             ProcessLens
           </h1>
           <p className="text-xs" style={{ color: "var(--pl-text-dim)" }}>
-            AI-Powered Process Mining
+            {t("appTagline")}
           </p>
         </div>
       </div>
-
-      <a
-        href="https://github.com/rirumel/processlens"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="text-sm px-3 py-1.5 rounded-md transition-colors"
-        style={{
-          color: "var(--pl-text-muted)",
-          border: "1px solid var(--pl-border)",
-        }}
-      >
-        GitHub ↗
-      </a>
+      <div className="flex items-center gap-3">
+        <button
+          type="button"
+          onClick={toggleLanguage}
+          className="text-sm font-medium px-3 py-1.5 rounded-md transition-colors"
+          style={buttonStyle}
+          aria-label="Switch language"
+        >
+          {language === "en" ? "DE" : "EN"}
+        </button>
+        <button
+          onClick={toggleTheme}
+          className="p-2 rounded-md transition-colors"
+          style={{
+            color: "var(--pl-text-muted)",
+            border: "1px solid var(--pl-border)",
+          }}
+          aria-label="Toggle theme"
+        >
+          {theme === "dark" ? <Sun size={16} /> : <Moon size={16} />}
+        </button>
+      </div>
     </header>
   );
 }
